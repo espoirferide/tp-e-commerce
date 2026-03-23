@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+      @font-face {
+        font-family: 'Quella';
+        src: url('fonts/Quella.ttf');
+      }
+
+</style>
+<style type="text/tailwindcss">
+      @theme{
+        --font-poppins: "Poppins", sans-serif;
+        --font-quella: "Quella", sans-serif;
+      }
+
+</style>
+    <title>E-Commerce</title>
+</head>
+<body class="font-poppins">
+    <header class="flex mx-5 justify-between md:mx-10 lg:mx-12">
+     <div class="mt-3 flex gap-10 lg:gap-14"> 
+        <span class="font-quella text-2xl font-medium "> <a href="#">GREENMIND</a>  </span>
+  <span class="hidden md:flex gap-8 font-poppins lg:gap-10">
+  <a href="#">Home</a>
+  <a href="#" class="text-[rgba(30,30,30,0.5)]">Products</a> 
+  <a href="#" class="text-[rgba(30,30,30,0.5)]">Contacts</a>
+</span> 
+  </div> 
+        <div class="flex gap-2 mt-3 md:gap-6 lg:gap-10">
+      <a href="#"><i class="bi bi-cart2"></i> </a>  
+      <a href="#"><i class="bi bi-person"></i> </a>  
+      <b class="border-r h-5"></b>
+      <a href="#"><i class="bi bi-filter-right"></i> </a>  
+        </div>
+    </header>
+    <section class="mx-5 md:mx-10 lg:mx-12 px-5 rounded-lg bg-[rgba(193,220,220,1)] flex flex-col md:flex-row">
+    <div class="flex items-center flex-col mt-5">
+        <h1 class="font-poppins font-semibold text-xl md:text-3xl md:mt-2 mb-4 lg:text-5xl">Buy your dream plants</h1>
+        <span class="flex gap-5 md:gap-10 mb-2">
+      <small class="flex font-poppins flex-col lg:text-2xl">
+          <h6>50+</h6>  
+        <h6> Plant Species </h6>
+        </small>
+        <span class="border-r h-8"></span>
+         <small class="flex font-poppins flex-col lg:text-2xl">
+          <h6>100+</h6>  
+        <h6> Customers </h6>
+        </small>
+        </span>
+        <span class="relative">
+        <input type="text" placeholder="What are you looking for?" class="text-[rgba(30,30,30,0.5)] border border-[rgba(193,220,220,1)]  w-[250px] h-10 px-2 rounded lg:w-[400px] bg-white">
+        <small class="absolute border border-transparent bg-[rgba(193,220,220,1)] w-7 h-7 rounded-lg right-2 top-1"><i class="bi bi-search flex justify-center mt-2"></i></small>
+        </span>
+    </div>
+    <div class=" md:flex items-end justify-end md:relative">
+        <span class="relative"> <img src="img/vert.png" alt="pot de fleur noir" class="w-[250px] h-[200px] md:w-[500px] md:h-[300px] md:relative md:right-[-60px] md:z-10 lg:w-[400px] xl:right-[-80%]"></span>
+         <h1 class="border bg-black h-[200px] w-[250px] lg:h-[250px] xl:w-[300px] rounded-[125px_125px_0_125px] hidden md:block right-8 xl:right-[-50%] bottom-2 md:absolute"></h1>
+       </div>
+    </section>
+    <section class="flex gap-5 md:gap-5 mx-5 mt-5 xl:mx-10">
+    <div class="w-[100px] md:w-[200px] md:ml-4">  <h1 class="font-bold mb-2 md:text-2xl">Best Selling Plants</h1> 
+  <p class="text-xs mb-2 md:text-xl "> Easiest way to healthy life by buying your favorite plants  </p>
+  <h6 class="border-[rgba(193,220,220,1)] bg-[rgba(193,220,220,1)] md:text-xl text-center">See more <i class="bi bi-arrow-right"></i> </h6> 
+  </div>
+  <div class="flex flex-col" ><img src="img/aloe.jpg" alt="Pot avec fleur" class="w-[150px] md:w-[220px] lg:h-[400px] xl:w-[450px] rounded ">
+       <span>Natural Plants</span>
+    <span>₱ 1,400.00</span></div>
+  <div class="hidden md:flex md:flex-col"><img src="img/fleurs.jpg" alt="Plante Artificiels" class="w-[220px] h-[350px] lg:h-[400px] xl:w-[450px]  rounded" >
+ <span>Artificial Plants</span>
+<span>₱ 900.00</span></div>
+<div class="hidden lg:flex md:flex-col"><img src="img/eualiptus.jpg" alt="Plante Artificiels" class="w-[280px] h-[350px] lg:h-[400px] xl:w-[450px]  rounded" >
+ <span>Artificial Plants</span>
+<span>₱ 3,500.00</span></div>
+    </section>
+    <section class="my-10 mx-5 text-center">
+        <div class="flex flex-col items-center">
+            <h1 class="font-bold">About us</h1>
+            <p>Order now and appreciate the beauty of nature</p>
+        </div>
+        <div class="my-10 md:flex md:gap-2">
+            <span class="flex flex-col items-center my-5">
+           <h1 class="border-[rgba(193,220,220,1)] bg-[rgba(193,220,220,1)] w-[30px] h-[30px] rounded-[15px] p-1"> <i class="bi bi-tree"></i> </h1>
+             <h1 class="font-bold">Large Assortment</h1>
+             <p>we offer many different types of products with fewer variations in each category.</p>
+            </span>
+           <span class="flex flex-col items-center my-5">
+             <h1 class="border-[rgba(193,220,220,1)] bg-[rgba(193,220,220,1)] w-[30px] h-[30px] rounded-[15px] p-1"><i class="bi bi-box-seam"></i> </h1>
+              <h1 class="font-bold">Fast & Free Shipping</h1>
+             <p>4-day or less delivery time, free shipping and an expedited delivery option.</p>
+           </span>
+            <span class="flex flex-col items-center my-5">
+                     <h1 class="border-[rgba(193,220,220,1)] bg-[rgba(193,220,220,1)] w-[30px] h-[30px] rounded-[15px] p-1"><i class="bi bi-telephone-outbound"></i></h1>
+              <h1 class="font-bold">24/7 Support</h1>
+             <p>answers to any business related inquiry 24/7 and in real-time.</p>
+            </span>
+        </div>
+    </section>
+    <section class="md:hidden">
+           <span class="text-center flex items-center flex-col">
+                <h1 class="font-semibold">Categories</h1>
+                <p>Find what you are looking for</p>
+              </span> 
+              <div class="bg-[rgba(193,220,220,1)] p-5"> <span class="flex justify-center flex-col">
+                <img src="img/paterre.jpg" alt="Plants Artificial" class="w-[200px] h-[300px] rounded-xl mx-auto">
+            <h1 class="font-semibold mx-auto">Natural Plants</h1> 
+            <button class="border-[rgba(193,220,220,1)] bg-white w-20 rounded mx-auto">Explore <i class="bi bi-arrow-right"></i> </button>
+        </span>
+              </div>
+    </section>
+    <section class="hidden md:block">
+              <span class="text-center flex items-center flex-col">
+                <h1 class="font-semibold">Categories</h1>
+                <p>Find what you are looking for</p>
+              </span> 
+              <div class="my-5 bg-[rgba(193,220,220,1)] flex gap-5 relative h-[500px]">
+         <span class="flex flex-col ml-5 top-[-40px] xl:left-8 absolute">
+            <img src="img/paterre.jpg" alt="Plants Artificial" class="w-[200px] h-[300px] lg:w-[280px] my-4 rounded-xl">
+            <h1 class="font-semibold">Natural Plants</h1>
+        </span>
+                    <span class="flex flex-col ml-5 absolute right-[40%]">
+            <img src="img/lumiere.jpg" alt="Plants Artificial" class="w-[200px] h-[300px] lg:w-[280px] my-4 rounded-xl">
+            <h1 class="font-semibold">Plant Accessories</h1>
+            <p class="text-xs text-center w-[200px]">Horem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button class="border-[rgba(193,220,220,1)] bg-white w-20 rounded mx-auto mt-2">Explore <i class="bi bi-arrow-right"></i> </button>
+
+        </span>
+           <span class="flex flex-col ml-5 absolute right-8 xl:right-16 top-[-30px]">
+            <img src="img/maison.jpg" alt="Plants Artificial" class="w-[200px] h-[300px] lg:w-[280px] my-4 rounded-xl">
+            <h1 class="font-semibold">Artificial Plants</h1>
+        </span>
+              </div>
+    </section>
+ <section class="mx-5 my-10 md:hidden">
+       <h1 class="font-bold"> What customers say about GREEMIND?</h1> 
+       <div class="border-transparent bg-[rgba(193,220,220,1)] rounded-xl p-5 h-[300px] relative">
+           <p class="text-xs absolute">Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+          <img src="img/john_doe.png" alt="john_doe" class="h-40 w-[120px] absolute bottom-5 left-0">
+        <div class="absolute bottom-[60px] left-[90px]"><h1>John Doe </h1>
+          <span class="text-xs">Youtuber</span></div>  
+           <span class="font-semibold absolute bottom-[30px] left-[90px]"> <i class="bi bi-star-fill"></i> 4.5</span>
+       </div>     
+ </section>
+  <section class="mx-5 my-10 hidden md:block xl:mx-10">
+       <h1 class="font-bold text-2xl mb-5 w-[350px]"> What customers say about GREEMIND?</h1>  <article class="flex gap-10">
+       <div class="border-transparent bg-[rgba(193,220,220,1)] rounded-xl p-5 h-[300px] w-[350px] lg:w-[500px] xl:w-[650px] relative">
+           <p class="text-[16px] absolute px-2">Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+          <img src="img/john_doe.png" alt="john_doe" class="h-40 w-[120px] absolute bottom-5 left-0">
+        <div class="absolute bottom-[60px] left-[100px]"><h1>John Doe </h1>
+          <span class="text-xs">Youtuber</span></div>  
+           <span class="font-semibold absolute bottom-[80px] right-[50px]"> <i class="bi bi-star-fill"></i> 4.5</span>
+       </div>  
+          <div class="border-transparent bg-[rgba(193,220,220,1)] rounded-xl p-5 h-[300px] w-[350px] lg:w-[500px] xl:w-[650px] relative">
+           <p class="text-[16px] absolute px-2">Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+          <img src="img/jeanette.png" alt="john_doe" class="h-40 w-[120px] absolute bottom-5 left-0">
+        <div class="absolute bottom-[60px] left-[120px]"><h1>John Doe </h1>
+          <span class="text-xs">Youtuber</span></div>  
+           <span class="font-semibold absolute bottom-[80px] right-[50px]"> <i class="bi bi-star-fill"></i> 4.5</span>
+       </div>  
+       </article>
+ </section>
+ <footer class="bg-[rgba(193,220,220,1)] md:hidden">
+  <div class="flex flex-col gap-3">
+    <h1 class="font-semibold m-2">GREENMIND </h1>
+    <p class="text-sm mb-1 mx-1">We help you find your dream plant</p>
+    <div class="flex gap-4 ml-2">
+   <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl">  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg> </button> 
+  <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl">    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg> </button>
+  <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+</svg> </button>
+  </div>
+  </div>
+<div class="flex gap-5 m-1">
+<span class="flex flex-col gap-5">
+ <a href="#"><h1 class="font-medium">Information</h1></a> 
+ <div class="text-[rgba(30,30,30,0.5)]">
+  <a href="#"><h4 class="text-sm">About</h4></a>
+  <a href="#"><h4 class="text-sm">Product</h4></a>
+  <a href="#"> <h4 class="text-sm">Blog</h4></a>
+  </div>
+</span>
+ <span class="flex flex-col gap-5">
+  <a href="#"><h1 class="font-medium">Company</h1></a>
+   <div class="text-[rgba(30,30,30,0.5)]">
+   <a href="#"><h4 class="text-sm">Community</h4></a>
+   <a href="#"><h4 class="text-sm">Career</h4></a>
+   <a href="#"> <h4 class="text-sm">Our story</h4></a>
+   </div>
+</span>
+ <span class="flex flex-col gap-5">
+  <a href="#"><h1 class="font-medium">Contact</h1></a>
+   <div class="text-[rgba(30,30,30,0.5)]">
+  <a href="#"> <h4 class="text-sm">Getting Started</h4></a>
+  <a href="#"><h4 class="text-sm">Pricing</h4></a>
+  <a href="#"><h4 class="text-sm">Resources</h4></a>
+  </div>
+</span>
+</div>
+<p class="m-2 text-sm text-[rgba(30,30,30,0.5)]">2023 all Right Reserved Term of use GREENMIND</p>
+ </footer>
+ <footer class="bg-[rgba(193,220,220,1)] hidden md:flex md:gap-5 px-5 lg:justify-between">
+ <article> <div class="flex flex-col gap-3">
+    <h1 class="font-semibold m-2">GREENMIND </h1>
+    <p class="text-sm mb-1 mx-1">We help you find your dream plant</p>
+    <div class="flex gap-4 ml-2">
+   <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl">  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg> </button> 
+  <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl">    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg> </button>
+  <button class="border-[rgba(30,30,30,0.5)]  w-8 h-8 border rounded-2xl"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter text-[rgba(30,30,30,0.75)] mx-auto" viewBox="0 0 16 16">
+  <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+</svg> </button>
+  </div>
+  </div>
+<p class="m-2 text-sm text-[rgba(30,30,30,0.5)]">2023 all Right Reserved Term of use GREENMIND</p> </article>
+<article>
+<div class="flex gap-5 m-1">
+<span class="flex flex-col gap-5">
+ <a href="#"><h1 class="font-medium">Information</h1></a> 
+ <div class="text-[rgba(30,30,30,0.5)]">
+  <a href="#"><h4 class="text-sm">About</h4></a>
+  <a href="#"><h4 class="text-sm">Product</h4></a>
+  <a href="#"> <h4 class="text-sm">Blog</h4></a>
+  </div>
+</span>
+ <span class="flex flex-col gap-5">
+  <a href="#"><h1 class="font-medium">Company</h1></a>
+   <div class="text-[rgba(30,30,30,0.5)]">
+   <a href="#"><h4 class="text-sm">Community</h4></a>
+   <a href="#"><h4 class="text-sm">Career</h4></a>
+   <a href="#"> <h4 class="text-sm">Our story</h4></a>
+   </div>
+</span>
+ <span class="flex flex-col gap-5">
+  <a href="#"><h1 class="font-medium">Contact</h1></a>
+   <div class="text-[rgba(30,30,30,0.5)]">
+  <a href="#"> <h4 class="text-sm">Getting Started</h4></a>
+  <a href="#"><h4 class="text-sm">Pricing</h4></a>
+  <a href="#"><h4 class="text-sm">Resources</h4></a>
+  </div>
+</span>
+</div>
+</article>
+ </footer>
+</body>
+</html>
